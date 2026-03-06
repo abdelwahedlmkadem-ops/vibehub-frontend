@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Big Five Personality Test | VibeHub Club</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+<script id="tailwind-config">
+    tailwind.config = {
+        darkMode: "class",
+        theme: {
+            extend: {
+                colors: {
+                    "primary": "#F4B41A", /* Dragon Golden Yellow */
+                    "navy": "#1B2A47",    /* Dragon Deep Navy Blue */
+                    "background-light": "#f8f7f5",
+                    "background-dark": "#0B111E", 
+                },
+                fontFamily: {
+                    "display": ["Inter", "sans-serif"]
+                },
+                borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+        },
+    }
+</script>
+<style>
+    body { font-family: 'Inter', sans-serif; }
+    /* Custom Gold Radio Button Styling */
+    input[type="radio"]:checked {
+        background-color: #F4B41A !important;
+        border-color: #F4B41A !important;
+    }
+    input[type="radio"]:focus {
+        --tw-ring-color: #F4B41A;
+    }
+</style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-navy dark:text-slate-100 font-display flex flex-col min-h-screen">
+
+<header class="flex items-center justify-between border-b border-primary/20 px-6 py-4 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md sticky top-0 z-50">
+    <a href="home.html" class="flex items-center gap-2 text-slate-500 hover:text-navy dark:hover:text-white transition-colors text-sm font-bold">
+        <span class="material-symbols-outlined text-[18px]">close</span> Cancel
+    </a>
+    <div class="flex items-center gap-2 text-navy dark:text-white font-black uppercase tracking-widest text-sm">
+        <span class="material-symbols-outlined text-primary">hub</span> VibeHub
+    </div>
+    <div class="w-16"></div> </header>
+
+<main class="flex-1 flex justify-center py-12 px-6">
+<div class="w-full max-w-[800px] flex flex-col">
+
+<div class="mb-10 text-center">
+    <span class="text-primary font-bold text-xs uppercase tracking-widest mb-2 block">Big Five Assessment</span>
+    <h1 class="text-3xl md:text-4xl font-black text-navy dark:text-white mb-6">Discover Your Domain</h1>
+    
+    <div class="w-full bg-slate-200 dark:bg-slate-800 rounded-full h-2 mb-2 overflow-hidden">
+        <div class="bg-primary h-2 rounded-full" style="width: 25%"></div>
+    </div>
+    <div class="flex justify-between text-xs font-bold text-slate-400">
+        <span>Question 5 of 20</span>
+        <span>25% Complete</span>
+    </div>
+</div>
+
+<form class="bg-white dark:bg-slate-900 rounded-2xl p-8 md:p-12 shadow-sm border border-gray-200 dark:border-slate-800 mb-8">
+    <h2 class="text-2xl font-black text-navy dark:text-white mb-8 text-center leading-relaxed">
+        I see myself as someone who is full of energy and enjoys taking charge of situations.
+    </h2>
+    
+    <div class="flex flex-col gap-4">
+        <label class="group flex items-center p-5 border-2 border-gray-100 dark:border-slate-800 rounded-xl cursor-pointer hover:border-primary dark:hover:border-primary transition-all bg-background-light dark:bg-slate-800">
+            <input type="radio" name="q5" value="strongly_agree" class="h-5 w-5 border-gray-300 text-primary focus:ring-primary"/>
+            <span class="ml-4 font-bold text-navy dark:text-white group-hover:text-primary transition-colors">Strongly Agree</span>
+        </label>
+        
+        <label class="group flex items-center p-5 border-2 border-gray-100 dark:border-slate-800 rounded-xl cursor-pointer hover:border-primary dark:hover:border-primary transition-all bg-background-light dark:bg-slate-800">
+            <input type="radio" name="q5" value="agree" class="h-5 w-5 border-gray-300 text-primary focus:ring-primary"/>
+            <span class="ml-4 font-bold text-navy dark:text-white group-hover:text-primary transition-colors">Agree</span>
+        </label>
+        
+        <label class="group flex items-center p-5 border-2 border-gray-100 dark:border-slate-800 rounded-xl cursor-pointer hover:border-primary dark:hover:border-primary transition-all bg-background-light dark:bg-slate-800">
+            <input type="radio" name="q5" value="neutral" class="h-5 w-5 border-gray-300 text-primary focus:ring-primary"/>
+            <span class="ml-4 font-bold text-navy dark:text-white group-hover:text-primary transition-colors">Neutral</span>
+        </label>
+        
+        <label class="group flex items-center p-5 border-2 border-gray-100 dark:border-slate-800 rounded-xl cursor-pointer hover:border-primary dark:hover:border-primary transition-all bg-background-light dark:bg-slate-800">
+            <input type="radio" name="q5" value="disagree" class="h-5 w-5 border-gray-300 text-primary focus:ring-primary"/>
+            <span class="ml-4 font-bold text-navy dark:text-white group-hover:text-primary transition-colors">Disagree</span>
+        </label>
+        
+        <label class="group flex items-center p-5 border-2 border-gray-100 dark:border-slate-800 rounded-xl cursor-pointer hover:border-primary dark:hover:border-primary transition-all bg-background-light dark:bg-slate-800">
+            <input type="radio" name="q5" value="strongly_disagree" class="h-5 w-5 border-gray-300 text-primary focus:ring-primary"/>
+            <span class="ml-4 font-bold text-navy dark:text-white group-hover:text-primary transition-colors">Strongly Disagree</span>
+        </label>
+    </div>
+</form>
+
+<div class="flex items-center justify-between">
+<button class="flex items-center gap-2 min-w-[120px] justify-center rounded-lg h-14 px-8 bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 text-navy dark:text-white text-base font-bold hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors shadow-sm">
+<span class="material-symbols-outlined">arrow_back</span>
+<span>Previous</span>
+</button>
+
+<a href="#" class="flex items-center gap-2 min-w-[120px] cursor-pointer justify-center rounded-lg h-14 px-8 bg-primary text-navy text-base font-black hover:bg-yellow-400 transition-all shadow-lg shadow-primary/20">
+<span>Next Step</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+
+<div class="mt-12 text-center">
+<p class="text-slate-400 text-sm flex items-center justify-center gap-2 font-medium">
+<span class="material-symbols-outlined text-xs">info</span>
+    Your progress is saved automatically
+</p>
+</div>
+
+</div>
+</main>
+
+<footer class="mt-auto py-8 px-6 border-t border-slate-200 dark:border-slate-800 bg-background-light dark:bg-slate-950">
+<div class="max-w-[800px] mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-slate-500 dark:text-slate-400 text-xs font-bold">
+<p>© 2026 VibeHub Club.</p>
+<p>Big Five Psychological Model</p>
+</div>
+</footer>
+</body></html>
